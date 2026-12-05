@@ -2436,3 +2436,18 @@ source = "https://github.com/DytallixHQ/dytallix"
 algorithms = ["ml-dsa"]
 note = "Testnet only"
 logo = "dytallix.webp"
+
+[[chain]]
+name = "Blackcoin-Dev V4"
+consensus = "post-quantum-ready"
+transactions = "post-quantum-ready"
+consensus_reason = "Core v30.1.7 implements ML-DSA-44 block signatures for quantum coinstakes. The staking rules gate their use by phase and retain a classical verification path."
+transactions_reason = "Core v30.1.7 implements ML-DSA-44 witness spending and wallet migration from eligible legacy outputs. The transaction rules depend on the output type and migration phase."
+website = "https://projectblackcoin.org/"
+source = "https://github.com/Blackcoin-Dev/Blackcoin"
+algorithms = ["ml-dsa"]
+note = "Blackcoin-Dev protocol V4"
+links = [
+  { title = "V4 spending and migration specification", url = "https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/doc/whitepaper-quantum-quasar.md" },
+  { title = "Proof-of-stake block signature checks", url = "https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/src/validation.cpp#L5835-L5889" },
+]
