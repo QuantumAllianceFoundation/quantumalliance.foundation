@@ -2436,3 +2436,18 @@ source = "https://github.com/DytallixHQ/dytallix"
 algorithms = ["ml-dsa"]
 note = "Testnet only"
 logo = "dytallix.webp"
+
+[[chain]]
+name = "Quantum Solution Coin"
+consensus = "post-quantum"
+transactions = "post-quantum"
+consensus_reason = "Judgment call: the project whitepaper says validators sign in ML-DSA-87 on a proof-of-stake beacon chain, live since 2026-12-05. No node source is published, so this rests on project documents. One operator runs all 16 validators."
+transactions_reason = "Judgment call: the whitepaper says every account transaction is signed with ML-DSA-87, and the public RPC answers qrl_chainId 0x1c31 for chain 7217. No node source is published. A fork of QRL 2.0 code, no third-party audit."
+website = "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/"
+algorithms = ["ml-dsa", "xmss"]
+note = "Single operator, no audit"
+links = [
+  { title = "Quantum Solution Coin whitepaper", url = "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/whitepaper/Quantum-Solution-Coin-Whitepaper.pdf" },
+  { title = "Quantum Solution Coin mainnet explorer", url = "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/#mainnet" },
+]
+logo = "quantum-solution-coin.webp"
