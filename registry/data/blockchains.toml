@@ -2436,3 +2436,17 @@ source = "https://github.com/DytallixHQ/dytallix"
 algorithms = ["ml-dsa"]
 note = "Testnet only"
 logo = "dytallix.webp"
+
+[[chain]]
+name = "ZETAPHY"
+consensus = "quantum-aware"
+transactions = "post-quantum-ready"
+consensus_reason = "Judgment call: every block vote also carries an ML-DSA-44 signature next to ed25519, but CometBFT consensus keys are still ed25519. The project's readiness inventory lists native ML-DSA consensus keys as open work."
+transactions_reason = "Mainnet accounts can opt in to ML-DSA-44 control and be locked against their secp256k1 key. Classical keys stay valid by default and the wallet does not yet prompt every holder to move."
+website = "https://app.sawasdeecoin.com/"
+source = "https://github.com/pospos191-alt/zetaphy"
+algorithms = ["ml-dsa"]
+note = "Opt-in ML-DSA-44 accounts"
+links = [
+  { title = "ZETAPHY quantum readiness inventory", url = "https://github.com/pospos191-alt/zetaphy/blob/main/docs/QUANTUM-READINESS.md" },
+]
