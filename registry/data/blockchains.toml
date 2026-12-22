@@ -899,14 +899,14 @@ logo = "tidecoin.webp"
 [[chain]]
 name = "Starknet"
 consensus = "quantum-aware"
-transactions = "quantum-aware"
+transactions = "post-quantum-ready"
 consensus_reason = "StarkWare's June 2026 roadmap commits to replacing Pedersen hashes with BLAKE2 and moving consensus signatures on-chain to post-quantum schemes such as Falcon-512. Consensus signatures remain classical today."
-transactions_reason = "Judgment call: account abstraction lets users deploy Falcon-512 wallets today, but those accounts are third-party code and the default remains classical. The roadmap plans PQ tooling and a legacy-contract migration kit."
+transactions_reason = "Opt-in post-quantum accounts are deployed on mainnet: Bramble, a wallet from the Starknet Foundation's innovation arm, ships an account class verifying SLH-DSA-128s with BLAKE2s or Falcon-512 (starknet-innovation/bramble). Unaudited; no default wallet prompts users, and classical keys stay valid."
 website = "https://www.starknet.io"
 source = "https://github.com/starkware-libs/sequencer"
-algorithms = []
-note = "Roadmap published June 2026"
-links = [{ title = "StarkWare: Starknet quantum-readiness roadmap", url = "https://starkware.co/blog/the-architecture-advantage-starknets-quantum-readiness-roadmap/" }]
+algorithms = ["slh-dsa", "fn-dsa"]
+note = "Opt-in PQ accounts, unaudited"
+links = [{ title = "Bramble: post-quantum account README", url = "https://github.com/starknet-innovation/bramble/blob/main/contracts/pq-account/README.md" }, { title = "StarkWare: Starknet quantum-readiness roadmap", url = "https://starkware.co/blog/the-architecture-advantage-starknets-quantum-readiness-roadmap/" }]
 logo = "starknet.webp"
 
 [[chain]]
